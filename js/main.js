@@ -1,4 +1,4 @@
-/* Guerreros Chankas Cargo - interacciones */
+/* Transporte Guerreros Cargo - interacciones */
 const WHATSAPP = '51933093774';
 const reducirMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const abrirWhatsApp = texto =>
@@ -33,17 +33,17 @@ const TODOS = [...RUTA, ...LIMA];
 const GALERIA = [
     { n: 12, cat: 'camiones', c: 'ancho', t: 'Nuestro camión furgón listo para salir' },
     { tipo: 'video', src: 'img/video_1.mp4', poster: 'img/galeria/thumbs/13.jpg', cat: 'video', c: 'alto', t: 'Mira cómo trabajamos' },
-    { n: 8,  cat: 'camiones', c: '',      t: 'Camión Guerreros Chankas en la sierra' },
+    { n: 8,  cat: 'camiones', c: '',      t: 'Nuestro camión en la sierra' },
     { n: 1,  cat: 'agencias', c: 'alto',  t: 'Agencia y equipo de atención' },
     { n: 13, cat: 'ruta',     c: 'ancho', t: 'Flota en parada de ruta' },
     { n: 9,  cat: 'camiones', c: 'alto',  t: 'Furgón cerrado para tus envíos' },
     { n: 11, cat: 'camiones', c: '',      t: 'Dos unidades en carretera' },
     { n: 6,  cat: 'ruta',     c: 'ancho',      t: 'Carretera hacia Andahuaylas' },
     { n: 4,  cat: 'agencias', c: 'alto',  t: 'Agencia en provincia' },
-    { n: 10, cat: 'camiones', c: 'ancho', t: 'Con el guerrero chanka a bordo' },
+    { n: 10, cat: 'camiones', c: 'ancho', t: 'Con el guerrero a bordo' },
     { n: 14, cat: 'ruta',     c: '',      t: 'Camión en la ruta de sierra' },
     { n: 7,  cat: 'ruta',     c: '',      t: 'Paisaje de nuestra ruta' },
-    { n: 5,  cat: 'agencias', c: '',      t: 'Equipo Guerreros Chankas' },
+    { n: 5,  cat: 'agencias', c: '',      t: 'Equipo Transporte Guerreros Cargo' },
     { n: 2,  cat: 'agencias', c: 'ancho',      t: 'Atención en agencia' },
     { n: 3,  cat: 'agencias', c: '',      t: 'Atención a clientes' }
 ];
@@ -135,7 +135,7 @@ document.getElementById('formCotizar').addEventListener('submit', function (e) {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(this));
     abrirWhatsApp(
-        `Hola Guerreros Chankas, quiero cotizar un envío.\n` +
+        `Hola Transporte Guerreros Cargo, quiero cotizar un envío.\n` +
         `Tipo: ${d.tipo}\nOrigen: ${d.origen}\nDestino: ${d.destino}` +
         (d.detalle ? `\nDetalle: ${d.detalle}` : '')
     );
@@ -372,7 +372,7 @@ document.getElementById('formContacto').addEventListener('submit', function (e) 
     if (!this.checkValidity()) { this.classList.add('was-validated'); return; }
     const d = Object.fromEntries(new FormData(this));
     abrirWhatsApp(
-        `Hola Guerreros Chankas, soy ${d.nombre}.\nServicio: ${d.servicio}` +
+        `Hola Transporte Guerreros Cargo, soy ${d.nombre}.\nServicio: ${d.servicio}` +
         (d.email ? `\nCorreo: ${d.email}` : '') +
         (d.telefono ? `\nTeléfono: ${d.telefono}` : '') +
         `\n\n${d.mensaje}`
